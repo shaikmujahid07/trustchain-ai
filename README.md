@@ -1,5 +1,7 @@
 # TrustChain AI — Extended Self-Auditing AI Decision Engine (SNH-AI-05)
 
+**Live Demo:** https://trustchain-ai-f4mpmzcxndhnji8og4eknm.streamlit.app/
+
 TrustChain AI is a self-auditing AI decision engine that goes beyond `APPROVE` / `DENY` by generating a complete, machine-readable technical audit trail plus **proactive recourse, formal conformal coverage guarantees, anomaly detection, and fairness/drift self-audits**:
 
 `Evidence Used → Provenance & Conflicts → Missing Info → 12 Policy Constraints → Conformal Uncertainty & OOD Guard → Decision → Counterfactual Recourse → Post-Decision Outcome, Online Retrain & Fairness/Drift Audit`
