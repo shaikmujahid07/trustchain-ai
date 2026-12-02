@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Test & model caches
+.pytest_cache/
+.model_cache/
+
+# Local SQLite database & environment files
+*.db
+.env
